@@ -1,0 +1,227 @@
+# 埋め込み文字列の差し替え規則（tools/build_gff.py で生成）
+modules\0100_uninvitedguests.mod	0100_lannon_farm.are	/Name	{1202}ラノン農場
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/Creature List[5]/LastName	ラノン
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/StoreList[0]/LocName	ピトニーの店
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/WaypointList[0]/LocalizedName	ラノン家からの出口
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/WaypointList[1]/MapNote	ラノン家
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[88]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[89]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[90]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[91]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[92]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[93]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[94]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[95]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[96]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[97]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[98]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[99]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[100]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[101]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[102]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[103]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[104]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[105]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[106]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[107]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[108]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[109]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[110]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[111]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[112]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[113]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[114]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[115]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[116]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[117]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[118]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[119]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[120]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[121]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[122]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[123]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[124]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[125]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[126]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[127]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[128]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[129]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[130]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[131]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[132]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[133]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[134]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[135]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[136]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[137]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[138]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[139]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[140]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[141]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[142]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[143]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[144]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[145]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[146]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[147]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[148]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[149]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[150]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[151]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[152]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[153]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[154]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[155]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[156]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/EnvironmentList[157]/LocName	スイレンの葉
+modules\0100_uninvitedguests.mod	0100_lannon_farm.git	/Door List[0]/LocName	ドア
+modules\0100_uninvitedguests.mod	0101_lannon_interior.are	/Name	ラノン家――屋内
+modules\0100_uninvitedguests.mod	0101_lannon_interior.git	/WaypointList[1]/LocalizedName	ラノン農場からの入口
+modules\0100_uninvitedguests.mod	0101_lannon_interior.git	/Placeable List[1]/ItemList[0]/LocalizedName	ピトニーの民兵の鎧
+modules\0100_uninvitedguests.mod	0101_lannon_interior.git	/Placeable List[1]/ItemList[0]/DescIdentified	ピトニーの民兵の鎧だ。村の民兵の装備にしては、なかなか立派に見える。ピトニーの祖父から受け継いだもので、魔法使いターマスが賭けに負けた折に魔法をかけたものだが、近ごろ使われた形跡はあまりない。
+modules\0100_uninvitedguests.mod	01_child.dlg	/EntryList[0]/Text	|  After quest complete |うえっ……あんた、緑色の血だらけだよ！
+modules\0100_uninvitedguests.mod	01_child.dlg	/EntryList[1]/Text	あのウロコ族、大きくて、うるさかった。パパとママが殺されちゃうかと思った。
+modules\0100_uninvitedguests.mod	01_ginni.dlg	/EntryList[0]/Text	ピトニーが酒に溺れる前なら、あのウロコ族くらい自分で追い払えたのにねえ。
+modules\0100_uninvitedguests.mod	01_ginni.dlg	/EntryList[1]/Text	| After quest complete |手を貸してくれて助かったよ、旅のお方。何年か前に、ウロコ族にあたしの姉さんと義兄さんを殺されてね……
+modules\0100_uninvitedguests.mod	01_ginni.utc	/LastName	ラノン
+modules\0100_uninvitedguests.mod	01_junior.dlg	/EntryList[0]/Text	ウロコ族なんて初めて見た！　ぼくもあんなしっぽがほしいなあ！
+modules\0100_uninvitedguests.mod	01_junior.dlg	/EntryList[1]/Text	| After quest complete |やっつけたの？　死体が見たい！　ねえ、いいでしょ、いいでしょ、ねえ！
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[0]/Text	| Initial encounter |しーっ！　旅のお方！　こっちだ！
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[1]/Text	困ったことになってな、旅のお方。ウロコ族だ！　二匹、おれとかみさんのところに押し入ってきたんだ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[2]/Text	出ていかなきゃ串刺しにするって言われてな。いまは家に居座ってて、おれたちは行くあてもねえ……
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[3]/Text	ウェスト・ハーバーまでは沼を歩いて一時間だ。ジニーとおれだけなら、行ってみるところだが。子どもたちのことがあるからな。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[4]/Text	家の中を荒らしまくってるようだ。笑い声やら騒ぎ声やらが聞こえる。おれの蜂蜜酒も飲んでるんだろうよ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[5]/Text	頼む、旅のお方！　子どもたちとかみさんのいるこんなところに、おれを置き去りにはしないだろう？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[6]/Text	本当か？　ありがたい。おれにはもったいねえ話だ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[7]/Text	| Give cudgel |ほら、これを持っていってくれ。たいした武器じゃないが、親父はトカゲの頭をかち割るにはこれが一番だと言い張っててな。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[8]/Text	| Give key, and start quest |それと、その……気をつけてな、旅のお方。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[9]/Text	| If player met Pitney but refused to help |気が変わったかい、旅のお方？　おれたちを助けてくれる気に、ってことだが。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[10]/Text	| If player agreed to help Pitney |家の中には二匹いるぞ、旅のお方。素早くやれば、不意を突けるはずだ！
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[11]/Text	| If player has defeated the lizardfollk |叫び声は聞こえたが、あんたのか、あいつらのかわからなくてな！　ああ、神々よ！　やつらは死んだのか？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[12]/Text	その話は、死体を片づけてからにしよう。子どもたちに、ずたずたのトカゲなんぞ見せたくない……ただでさえ、悪い夢を見てるんだ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[13]/Text	あの古いこん棒か？　おれの知るかぎり、沼ハエ一匹殺したことがあるかどうかってところだ。親父はウェスト・ハーバー一の法螺吹きだったからな。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[14]/Text	礼には及ばんよ、旅のお方。なんといっても、大変だったのはあんたのほうだ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[15]/Text	その、なんだ……礼にやれるものはあまりないんだが、もし褒美がほしいってんなら……
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[16]/Text	寝間着の下に隠してる、その酒瓶はどうなの？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[17]/Text	な、なにっ？　ジニー！　それは 1363 年もののハーヴェストの蜂蜜酒だぞ！　おれがハーヴェスト・カップを獲った年のだ！
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[18]/Text	あんたたち、十一年も幸せに暮らしてきたじゃないか。あたしと過ごした年月と同じだけね。どっちかにお別れを言うんだね。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[19]/Text	| Complete quest, give xp, and bestow reward |むう。わかったよ。命を救ってもらったんだしな。ただし、特別な日のためにとっておくと約束してくれ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[20]/Text	そうだな。残ってる中から好きなものを選んでくれ。値段も安くしておくよ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[21]/Text	いや……ここ何か月かで、うろつき始めたんだ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[22]/Text	ここから東に、おれの兄貴の農場がある。兄貴のところでもウロコ族を見かけるそうだ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[23]/Text	沼の奥で、何かがトカゲどもを住処から追い出してるんだろう。それで今度はおれたちの土地を狙ってる。おれはそう思ってる。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[24]/Text	ああ、そうだ。ウェスト・ハーバーでは毎年、このころにハーヴェスト祭をやるんだ。若い連中がハーヴェスト・カップを競い合う。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[25]/Text	祭りはあと何日かでやるんだ。よかったらうちに泊まって、祭りまでいてくれていい……
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/EntryList[26]/Text	| Quest complete |さて、家の中の死体を片づけにゃならんな……
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[2]/Text	村に隠れることはできないのか？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[3]/Text	ウロコ族？　あなたの家で何をしているんだ？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[4]/Text	それはそちらの問題で、私には関係ないな。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[5]/Text	わかった、ウロコ族は私が片づけよう。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[6]/Text	それはどうかな。考えさせてくれ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[7]/Text	| Evil response |もちろん置き去りにするさ。お前の家族など、私には関係ない。さらばだ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[8]/Text	ここにいてくれ。ウロコ族は私が片づける。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[12]/Text	ああ。どんな手を使ってでも、リザードフォークを家から追い出そう。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[13]/Text	自分の家族も守れないなら、私の知ったことではない。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[14]/Text	ああ、家族は無事だ。早く家の中へ戻してやるといい。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[15]/Text	危ないところだったが、なんとか倒した。トカゲ殺しのこん棒を貸してくれて助かった。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[16]/Text	二匹とも死んだ。だが、後片づけは自分でしてくれ。
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[22]/Text	ずいぶん酒をそろえているようだな。いくらか売ってもらえないか？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[23]/Text	このあたりでは、リザードフォークはよく見かけるのか？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[24]/Text	ハーヴェスト・カップとか言っていたな？
+modules\0100_uninvitedguests.mod	01_pitney.dlg	/ReplyList[25]/Text	さらばだ。
+modules\0100_uninvitedguests.mod	01_pitney_store.utm	/LocName	ピトニーの店
+modules\0100_uninvitedguests.mod	cudgel.uti	/Description	頑丈な金属製のこん棒。
+modules\0100_uninvitedguests.mod	cudgel.uti	/LocalizedName	爬虫類殺しのこん棒
+modules\0100_uninvitedguests.mod	cudgel.uti	/DescIdentified	沼地に暮らすラノン家に伝わる武器。血の気の多いリザードフォークとの戦いで絶大な効果を上げたと言われるこん棒だが……それを振るう勇気のある者がいればの話だ。
+modules\0100_uninvitedguests.mod	harvestmead.uti	/LocalizedName	1363 年もののハーヴェストの蜂蜜酒
+modules\0100_uninvitedguests.mod	harvestmead.uti	/DescIdentified	ウェスト・ハーバーの村議会がハーヴェスト・カップの優勝者にハーヴェストの外套を贈るようになる前は、バックマン家自慢の蜂蜜酒を一瓶贈っていた。この慣習は 1364 年、怒れる主婦が「村の若者に悪影響だ」と訴えてやめになった。ピトニー・ラノンは幸運にも、その前年にハーヴェスト・カップを獲得しており、以来この一瓶を大切にしまっている。
+modules\0100_uninvitedguests.mod	housekey.uti	/LocalizedName	ラノン家の鍵
+modules\0100_uninvitedguests.mod	housekey.uti	/DescIdentified	ラノン家の玄関の鍵だ。
+modules\0100_uninvitedguests.mod	militia_armor.uti	/LocalizedName	ピトニーの民兵の鎧
+modules\0100_uninvitedguests.mod	militia_armor.uti	/DescIdentified	ピトニーの民兵の鎧だ。村の民兵の装備にしては、なかなか立派に見える。ピトニーの祖父から受け継いだもので、魔法使いターマスが賭けに負けた折に魔法をかけたものだが、近ごろ使われた形跡はあまりない。
+modules\0100_uninvitedguests.mod	module.ifo	/Mod_Description	これはレベル 1 のキャラクター向けのサンプルモジュールだ。\r\n「夜の帳が死者の沼に降りた。一人旅のあなたは静かな土の道へ折れ、小さな農家を見つける。だがこの夜、訪ねてきたのはあなただけではなかった……」\r\n
+modules\0100_uninvitedguests.mod	module.ifo	/Mod_Name	招かれざる客
+modules\0100_uninvitedguests.mod	module.jrl	/Categories[0]/Name	招かれざる客
+modules\0100_uninvitedguests.mod	module.jrl	/Categories[0]/EntryList[0]/Text	ピトニー・ラノンとその家族は、二匹のリザードフォークに家を追い出された。\r\nピトニーは助けを求めたが、あなたは断った。
+modules\0100_uninvitedguests.mod	module.jrl	/Categories[0]/EntryList[1]/Text	ピトニー・ラノンとその家族は、二匹のリザードフォークに家を追い出された。怪物たちはまだ家の中で、楽しげに荒らしまわっている。\r\nあなたはピトニーの招かれざる客を追い払うことを引き受けた……どんな手を使ってでも。
+modules\0100_uninvitedguests.mod	module.jrl	/Categories[0]/EntryList[2]/Text	ラノン家を荒らしていた二匹のリザードフォークを倒した。\r\nあとはピトニー・ラノンに朗報を伝えるだけだ……
+modules\0100_uninvitedguests.mod	module.jrl	/Categories[0]/EntryList[3]/Text	ラノン家を荒らしていた二匹のリザードフォークを倒した。\r\nピトニー・ラノンは礼として、高価な 1363 年もののハーヴェストの蜂蜜酒を贈ってくれた。
+modules\t_x2.mod	t01_aruna.dlg	/ReplyList[144]/Text	さっきは何を心配していたんだ？
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[351]/Description	<i>ヴェラ・ウェルズ\r\nウェスト・ハーバーの心優しき人。\r\n襲撃で最初に倒れ、多くの者が逃れる時を稼いだ。\r\n彼女の犠牲により、我らは生き延びた。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[352]/Description	<i>ゲイオーグ・レッドフェル\r\nウェスト・ハーバーの不屈の村長。\r\n最も苦しい時に、身を捧げて村をまとめ上げた。\r\nその指導を決して忘れるな。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[353]/Description	<i>イアン・ハーマン\r\nウェスト・ハーバーの忠実な息子。村を守り、命を捧げた。\r\nこの石を、彼を偲ぶ証しとせよ。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[354]/Description	<ダナン・スターリング\r\n愛しき子、あまりにも早く我らから奪われた。その魂は安らぎ、その命の仇は討たれた。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[355]/Description	<i>レッタ・スターリング\r\n愛しき妻にして母。\r\nネヴァーウィンター生まれだが、ウェスト・ハーバーを真の故郷として知るに至った。\r\n影の王といえども、彼女の遺したものを継ぐ我らを止められはしない。</i>\r\n
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[356]/Description	<i>エイミー・ファーン\r\n<i>孤児であったが、ウェスト・ハーバーの娘であった。\r\n非道な敵との戦いに倒れたが、その勇気は比類ない。\r\nその魂はミストラのかたわらにあり、魔法の道を永遠に学び続ける。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[372]/Description	<i>ルーイ・ジョンズ\r\n豚を愛した。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[373]/Description	<i>ウィル・モスフェルド\r\nモスフェルド家の頼もしき腕。\r\n言葉は少なく、力は強かった。\r\n影の王は、彼を失った代償を払った。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[374]/Description	<i>ウェブ・モスフェルド\r\nモスフェルド家の忠実な息子。\r\n心優しく、最後まで揺るがなかった。\r\n穏やかな男であったが、力の真の価値を知っていた。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[375]/Description	<i>ウォード・モスフェルド\r\nウェスト・ハーバーの強き息子。\r\n恐るべき襲撃者に立ち向かい、村を守った。\r\n彼を倒せたのは影の王のみ。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[376]/Description	<i>ピアソン・カイ\r\n勤勉なる魂。\r\n常により良い未来を見つめ、他の者がそれを見られるよう命を捧げた。\r\n願わくは、チョーンティアの慈悲のもとに。</i>
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[382]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[383]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[384]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[385]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[386]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[387]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[388]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\t_x2.mod	t01_west_harbor.git	/EnvironmentList[389]/Description	勤勉な蜂が群がる巣箱だ。ここでは相当な量の蜂蜜が作られているに違いない。
+modules\westgate_ar1500.mod	s_altama.utm	/LocName	雑貨のソッズ
+modules\westgate_ar1500.mod	s_black_eye.utm	/LocName	ブラック・アイ亭の店
+modules\westgate_ar1500.mod	s_okuzo.utm	/LocName	オクゾ輸入品店
+modules\westgate_ar1600.mod	s_armorer.utm	/LocName	防具屋
+modules\westgate_ar1600.mod	s_crafting.utm	/LocName	工作素材の商人
+modules\westgate_ar1600.mod	s_druid.utm	/LocName	自然（ドルイド）の商人
+modules\westgate_ar1600.mod	s_mintassan.utm	/LocName	ミンタッサンの店
+modules\westgate_ar1600.mod	s_track.utm	/LocName	競走場
+modules\westgate_ar1600.mod	s_weapon.utm	/LocName	武器商人
+modules\westgate_ar1700.mod	l_1715_light.uen	/LocalizedName	金色
+modules\westgate_ar1700.mod	store_c_obid.utm	/LocName	オビッドの店
+modules\westgate_ar1700.mod	s_bent_mermaid.utm	/LocName	曲がった人魚亭
+modules\westgate_ar1800.mod	s_drow.utm	/LocName	ドロウの商人
+modules\westgate_ar1800.mod	s_lizard_witch.utm	/LocName	トカゲの魔女
+modules\westgate_ar1800.mod	s_shar.utm	/LocName	シャーの神殿
+localvault\adaurharbor.bic		/Description	北方にいる心優しいダークエルフの噂話が、ウェスト・ハーバーの村人たちの同情を誘ったのかもしれない。村人たちは、自分たちの中で暮らしていた孤児のドロウの男の子に哀れみをかけた。アダウアの母親が、なぜこの小さな沼の村へ来たのかは、養父デイガンにさえわからない。成長するにつれ、アダウアは気づいた。人々が種族ゆえに、過剰なほど親切にし、敵意を表に出さぬよう気を遣っていることに。村人たちの期待にしだいに苛立ち、彼は自らの血筋の暗い面を学ぶ道を選んだ。ウェスト・ハーバーの誰も知らないが、アダウアは密かに、ドロウの盗賊神ヴァエラウンの司祭の座を継いでいる。
+localvault\adaurharbor1.bic		/Description	北方にいる心優しいダークエルフの噂話が、ウェスト・ハーバーの村人たちの同情を誘ったのかもしれない。村人たちは、自分たちの中で暮らしていた孤児のドロウの男の子に哀れみをかけた。アダウアの母親が、なぜこの小さな沼の村へ来たのかは、養父デイガンにさえわからない。成長するにつれ、アダウアは気づいた。人々が種族ゆえに、過剰なほど親切にし、敵意を表に出さぬよう気を遣っていることに。村人たちの期待にしだいに苛立ち、彼は自らの血筋の暗い面を学ぶ道を選んだ。ウェスト・ハーバーの誰も知らないが、アダウアは密かに、ドロウの盗賊神ヴァエラウンの司祭の座を継いでいる。
+localvault\barranfenwalker.bic		/Description	いじめられた子どもが、たくましい大人に育ち、悪循環を断ち切ることもある。だがバランはそうではなかった。冷淡そうなエルフを養父に持つ、孤児のハーフリングで、周囲の人間に比べていつも小柄だった。バランは目立たぬ術を身につけ、他人を面倒に巻き込む陰険な計画を練るようになった。本を盗み、死んだ猫を置き……そうして少年時代は、意地の悪いいたずらと復讐の連続になった。身体的にバランを恐れる者はいないが、背を向けたとき彼が<i>何をしかねない</i>かと、ほとんどの者が恐れている。
+localvault\barranfenwalker1.bic		/Description	いじめられた子どもが、たくましい大人に育ち、悪循環を断ち切ることもある。だがバランはそうではなかった。冷淡そうなエルフを養父に持つ、孤児のハーフリングで、周囲の人間に比べていつも小柄だった。バランは目立たぬ術を身につけ、他人を面倒に巻き込む陰険な計画を練るようになった。本を盗み、死んだ猫を置き……そうして少年時代は、意地の悪いいたずらと復讐の連続になった。身体的にバランを恐れる者はいないが、背を向けたとき彼が<i>何をしかねない</i>かと、ほとんどの者が恐れている。
+localvault\brigidchandler.bic		/Description	デイガンは養女ブリジッドに、あまり温かく接したことがない。それでもブリジッドは、わりあい楽に暮らしてきた。美しく、愉快で、自由奔放な若い女性で、頼めば喜んで手伝ってくれる男の子がいつもいた。ブリジッドは、愚かで無力なふりをするのが好きだが、実際はそのどちらでもない。生まれ持った呪文の才が現れ始めたことがデイガンには不満だ。ブリジッドは自分の力を学ぼうとしないからだ。まったく責任感がないにもかかわらず、ウェスト・ハーバーの村人たちは、彼女がくれる心地よさゆえに彼女を愛している。甘いばかりで辛さのない娘で、デイガン以外の誰にとってもそれでよいのだ。
+localvault\brigidchandler1.bic		/Description	デイガンは養女ブリジッドに、あまり温かく接したことがない。それでもブリジッドは、わりあい楽に暮らしてきた。美しく、愉快で、自由奔放な若い女性で、頼めば喜んで手伝ってくれる男の子がいつもいた。ブリジッドは、愚かで無力なふりをするのが好きだが、実際はそのどちらでもない。生まれ持った呪文の才が現れ始めたことがデイガンには不満だ。ブリジッドは自分の力を学ぼうとしないからだ。まったく責任感がないにもかかわらず、ウェスト・ハーバーの村人たちは、彼女がくれる心地よさゆえに彼女を愛している。甘いばかりで辛さのない娘で、デイガン以外の誰にとってもそれでよいのだ。
+localvault\caladwhitecinder.bic		/Description	カラドは昔から、養父の小言を真剣に受け止めてきた。ウェスト・ハーバーのほとんどの人々は、デイガンの厳しい気質を聞き流すか、苦労して耐えるかだが、カラドはデイガンを手本に自分を磨いた。カラドは子どものころから変わり者だった。冒険的な仕事には見向きもせず、農夫や庭師として日々を過ごした。旅の太陽の魂の修道士たちに感化され、心と体の限界を超える術を学ぼうとしている。言うまでもなく、ウェスト・ハーバーの民の大半には、彼の志が理解しがたい。それでも村の仲間は、奇妙な男だと思いつつカラドを好いている。何事にも正直で、親切で、信頼できるからだ。
+localvault\caladwhitecinder1.bic		/Description	カラドは昔から、養父の小言を真剣に受け止めてきた。ウェスト・ハーバーのほとんどの人々は、デイガンの厳しい気質を聞き流すか、苦労して耐えるかだが、カラドはデイガンを手本に自分を磨いた。カラドは子どものころから変わり者だった。冒険的な仕事には見向きもせず、農夫や庭師として日々を過ごした。旅の太陽の魂の修道士たちに感化され、心と体の限界を超える術を学ぼうとしている。言うまでもなく、ウェスト・ハーバーの民の大半には、彼の志が理解しがたい。それでも村の仲間は、奇妙な男だと思いつつカラドを好いている。何事にも正直で、親切で、信頼できるからだ。
+localvault\cyllameadows.bic		/Description	シラは昔から音楽と男が好きで、とくに自分よりずっと大柄な男が好みだ。人間に囲まれたノームとしてウェスト・ハーバーで育ったから、それも容易だった。ノームとの恋など妙だと思う男もいるが、シラの陽気な人柄と明るい笑顔に、疑っていた者もたいてい心を許す。デイガンは養女がこの先どう生きていくのかよくわからないが、音楽の才があるのは明らかだ。近ごろ、シラが何人もの求婚者にしている仕打ちには心を痛めている。シラは自分の都合のために男を利用し、用が済めば冷酷に失望させる癖があるのではないか、とデイガンは考えている。
+localvault\cyllameadows1.bic		/Description	シラは昔から音楽と男が好きで、とくに自分よりずっと大柄な男が好みだ。人間に囲まれたノームとしてウェスト・ハーバーで育ったから、それも容易だった。ノームとの恋など妙だと思う男もいるが、シラの陽気な人柄と明るい笑顔に、疑っていた者もたいてい心を許す。デイガンは養女がこの先どう生きていくのかよくわからないが、音楽の才があるのは明らかだ。近ごろ、シラが何人もの求婚者にしている仕打ちには心を痛めている。シラは自分の都合のために男を利用し、用が済めば冷酷に失望させる癖があるのではないか、とデイガンは考えている。
+localvault\emmagoodneighbor.bic		/Description	気難しいデイガンですら、養女エマの頭脳が優れ、想像力に富むことは認めている。どんな問題も創意工夫で解いてしまう力は、窮屈なウェスト・ハーバーの誰にも勝る。ただ、ユーモアの欠如が目立つため、しだいに周囲の評価を落とし、彼女も他人の考えや意見を軽く見るようになった。エマは時間のほとんどを魔法の鍛錬と読書に費やしている。魔法を十分に身につけ、ウェスト・ハーバーを離れて、ラスカンのアーケイン・ブラザーフッドのような名士たちと交わることを夢見ている。
+localvault\emmagoodneighbor1.bic		/Description	気難しいデイガンですら、養女エマの頭脳が優れ、想像力に富むことは認めている。どんな問題も創意工夫で解いてしまう力は、窮屈なウェスト・ハーバーの誰にも勝る。ただ、ユーモアの欠如が目立つため、しだいに周囲の評価を落とし、彼女も他人の考えや意見を軽く見るようになった。エマは時間のほとんどを魔法の鍛錬と読書に費やしている。魔法を十分に身につけ、ウェスト・ハーバーを離れて、ラスカンのアーケイン・ブラザーフッドのような名士たちと交わることを夢見ている。
+localvault\ephraelablessed.bic		/Description	エフラエラは母親のことをほとんど知らない。デイガンらがふともらした数少ない話から、母はウェスト・ハーバーの誰とも変わらない、ごく普通の女性だったと考えている。だがエフラエラ自身は、普通とはほど遠い。明らかに天界の血を引き、輝くような容姿と、超自然的な力強い声で、見る者を魅了し、惹きつける。多くの村人は、ソード・コーストに降り立った天使のように彼女を扱うが、デイガンの煮え切らない接し方のおかげで、彼女はいつも冷静でいられた。他人を容易に動かせるからこそ、周囲の人々に常に正しくふさわしい手本を示す重い責任があると、エフラエラは決めている。
+localvault\ephraelablessed1.bic		/Description	エフラエラは母親のことをほとんど知らない。デイガンらがふともらした数少ない話から、母はウェスト・ハーバーの誰とも変わらない、ごく普通の女性だったと考えている。だがエフラエラ自身は、普通とはほど遠い。明らかに天界の血を引き、輝くような容姿と、超自然的な力強い声で、見る者を魅了し、惹きつける。多くの村人は、ソード・コーストに降り立った天使のように彼女を扱うが、デイガンの煮え切らない接し方のおかげで、彼女はいつも冷静でいられた。他人を容易に動かせるからこそ、周囲の人々に常に正しくふさわしい手本を示す重い責任があると、エフラエラは決めている。
+localvault\erradenmarkmaker.bic		/Description	エラデンは、自分が代々続く武器鍛冶の家系だと知っているが、母や親族についてのそれ以外の詳細は、時の彼方に失われたか、養父デイガンの胸の内にしまわれている。エラデンの灰色がかった容姿と厳しい物腰は町のほとんどの人に敬遠されるが、民兵の一部には歓迎されている。民兵はたいてい怠け者の地元民の寄せ集めだが、規律ある軍務を固く信じるエラデンのおかげで、まとまりのある戦力になりつつある。献身と集中力を尊敬する者は多いが、友と思う者はほとんどいない。デイガンは養女の態度が執着に近いとは思っていないが、エラデンはデイガンの意見を、父の代わりとしてはお粗末だと切り捨てている。
+localvault\erradenmarkmaker1.bic		/Description	エラデンは、自分が代々続く武器鍛冶の家系だと知っているが、母や親族についてのそれ以外の詳細は、時の彼方に失われたか、養父デイガンの胸の内にしまわれている。エラデンの灰色がかった容姿と厳しい物腰は町のほとんどの人に敬遠されるが、民兵の一部には歓迎されている。民兵はたいてい怠け者の地元民の寄せ集めだが、規律ある軍務を固く信じるエラデンのおかげで、まとまりのある戦力になりつつある。献身と集中力を尊敬する者は多いが、友と思う者はほとんどいない。デイガンは養女の態度が執着に近いとは思っていないが、エラデンはデイガンの意見を、父の代わりとしてはお粗末だと切り捨てている。
+localvault\evanwavetouched.bic		/Description	エヴァンは幼いころから気まぐれで、人付き合いにむらがあり、長く荒野へ姿を消すことも多かった。だが人並みはずれた存在感で、それでも抜群の人気者であり、村の揉め事をおさめる腕でたちまち知られるようになった。村の人々の知らないことだが、彼は水の精霊に導かれていると感じていた。おそらく、元素の血筋のためだろう。
+localvault\evanwavetouched1.bic		/Description	エヴァンは幼いころから気まぐれで、人付き合いにむらがあり、長く荒野へ姿を消すことも多かった。だが人並みはずれた存在感で、それでも抜群の人気者であり、村の揉め事をおさめる腕でたちまち知られるようになった。村の人々の知らないことだが、彼は水の精霊に導かれていると感じていた。おそらく、元素の血筋のためだろう。
+localvault\evielwhitehunter.bic		/Description	エヴィエルは養父デイガンと同じエルフだが、彼に親近感はあまり抱いていない。子どものころから、屋内や人の中にいるのを嫌った。閉ざされた場所はすぐに彼女を苛立たせ、落ち着かなくさせる。一か所にとどまるのが嫌いで、人間の集落の意味がわからない。デイガンは、ウッドエルフの血のどこかが原因だろうと考えているが、そう理解したところで、エヴィエルが他人に心を開くわけではない。近年は北へ北へと旅を重ね、冬の風に母の声が聞こえるとデイガンに語っている。デイガンはその話をあまり真に受けていないが、否定しようと骨を折ってもいない。
+localvault\evielwhitehunter1.bic		/Description	エヴィエルは養父デイガンと同じエルフだが、彼に親近感はあまり抱いていない。子どものころから、屋内や人の中にいるのを嫌った。閉ざされた場所はすぐに彼女を苛立たせ、落ち着かなくさせる。一か所にとどまるのが嫌いで、人間の集落の意味がわからない。デイガンは、ウッドエルフの血のどこかが原因だろうと考えているが、そう理解したところで、エヴィエルが他人に心を開くわけではない。近年は北へ北へと旅を重ね、冬の風に母の声が聞こえるとデイガンに語っている。デイガンはその話をあまり真に受けていないが、否定しようと骨を折ってもいない。
+localvault\gephetmaladoric.bic		/Description	ゲフェット・マラドリックの奇妙な容姿は、明らかに地獄の血筋に由来する。そっけないデイガンに育てられたが、肌の色と目立つ角のせいで、ほかのウェスト・ハーバーの人々とは違っていた。地獄の力の才も早くから明らかで、揉め事を持ちかけてきた者には妖術の攻撃を放った。「普通の」人々を見下していることは、デイガンを含む村人の誰の目にも明らかだ。ゲフェットの嘘の上手さは誰もが知るところで、どんな情報でも当てにならない相手と思われている。村を通る旅人を餌食にするのが大好きで、その場で作り上げた荒唐無稽な嘘の網で、怖がらせたり、うっとりさせたりする。村人がゲフェットの悪ふざけに目を光らせていなければ、死んでしまう旅人がもっと出ただろう……それどころか、もっとひどい目にあう者も。
+localvault\gephetmaladoric1.bic		/Description	ゲフェット・マラドリックの奇妙な容姿は、明らかに地獄の血筋に由来する。そっけないデイガンに育てられたが、肌の色と目立つ角のせいで、ほかのウェスト・ハーバーの人々とは違っていた。地獄の力の才も早くから明らかで、揉め事を持ちかけてきた者には妖術の攻撃を放った。「普通の」人々を見下していることは、デイガンを含む村人の誰の目にも明らかだ。ゲフェットの嘘の上手さは誰もが知るところで、どんな情報でも当てにならない相手と思われている。村を通る旅人を餌食にするのが大好きで、その場で作り上げた荒唐無稽な嘘の網で、怖がらせたり、うっとりさせたりする。村人がゲフェットの悪ふざけに目を光らせていなければ、死んでしまう旅人がもっと出ただろう……それどころか、もっとひどい目にあう者も。
+localvault\hadanshieldcleft.bic		/Description	子どものころ、ハダンはドワーフらしい小柄で頑丈な体のおかげで、子どもじみた企みやいたずらの格好の相棒だった。よく面倒を起こしたが、ウェスト・ハーバーの大人のほとんどは、根はいい子だと見抜いていた。ほかの子どもは必ずしも寛大ではなく、ハダンは冗談を面白がらない相手から身を守る術を学ぶ必要があった。若者になっても、闘志といたずら好きは変わらない。デイガンは養子とそこそこうまくやっている。ハダンが出会うほぼ誰にでも友好的であろうとするからだ。
+localvault\hadanshieldcleft1.bic		/Description	子どものころ、ハダンはドワーフらしい小柄で頑丈な体のおかげで、子どもじみた企みやいたずらの格好の相棒だった。よく面倒を起こしたが、ウェスト・ハーバーの大人のほとんどは、根はいい子だと見抜いていた。ほかの子どもは必ずしも寛大ではなく、ハダンは冗談を面白がらない相手から身を守る術を学ぶ必要があった。若者になっても、闘志といたずら好きは変わらない。デイガンは養子とそこそこうまくやっている。ハダンが出会うほぼ誰にでも友好的であろうとするからだ。
+localvault\haraldweaver.bic		/Description	滑稽なほど紛らわしい名前を負ったハラルド・ウィーバーは、巨体の荒くれ者の青年で、ウェスト・ハーバーの村を誇りに思うのと同じくらい、自分のオークの血を誇りに思っている。村の境界と「名誉」（彼の言葉だ）を暴力で守ろうとするので、村人はたびたび不安にさせられる。ハラルドは敵を引き裂き、戦場で打ちのめされ辱められる姿を見るのを喜ぶ。エルフのデイガンが養父であることなど、どうでもいいらしい。ハラルドは、デイガンとあらゆる点で正反対だからだ。しつこく恨みを抱くこともあるが、ウェスト・ハーバーの民の大半は、彼を我慢できる相手だと思っている。ただ、彼の郷土愛が決して冷めないことを願っている。
+localvault\haraldweaver1.bic		/Description	滑稽なほど紛らわしい名前を負ったハラルド・ウィーバーは、巨体の荒くれ者の青年で、ウェスト・ハーバーの村を誇りに思うのと同じくらい、自分のオークの血を誇りに思っている。村の境界と「名誉」（彼の言葉だ）を暴力で守ろうとするので、村人はたびたび不安にさせられる。ハラルドは敵を引き裂き、戦場で打ちのめされ辱められる姿を見るのを喜ぶ。エルフのデイガンが養父であることなど、どうでもいいらしい。ハラルドは、デイガンとあらゆる点で正反対だからだ。しつこく恨みを抱くこともあるが、ウェスト・ハーバーの民の大半は、彼を我慢できる相手だと思っている。ただ、彼の郷土愛が決して冷めないことを願っている。
+localvault\hellaearthstar.bic		/Description	ゴールド・ドワーフの少女にとって、冷たい気質のエルフを養父にして育つのは楽ではなかった。ヘラは、デイガンや村人たちとの会話より、沼を歩くことのほうから多くを得た。ソード・コースト沖で嵐が船に及ぼす力を目の当たりにして、大地と空を偉大で恐ろしい力と見なすようになった。若い大人としての一歩を踏み出すころには、自然こそが人々よりも仕えるべきものだと結論していた。自然を敬わず恐れぬ者は、その力と向き合うよう強いられなければならない。デイガンはヘラの極端な言動と考え方にかなり心を乱されているが、いずれ卒業してくれることを願っている。
+localvault\hellaearthstar1.bic		/Description	ゴールド・ドワーフの少女にとって、冷たい気質のエルフを養父にして育つのは楽ではなかった。ヘラは、デイガンや村人たちとの会話より、沼を歩くことのほうから多くを得た。ソード・コースト沖で嵐が船に及ぼす力を目の当たりにして、大地と空を偉大で恐ろしい力と見なすようになった。若い大人としての一歩を踏み出すころには、自然こそが人々よりも仕えるべきものだと結論していた。自然を敬わず恐れぬ者は、その力と向き合うよう強いられなければならない。デイガンはヘラの極端な言動と考え方にかなり心を乱されているが、いずれ卒業してくれることを願っている。
+localvault\ilariamiller.bic		/Description	イラリアは母のことをよく知らないが、ウェスト・ハーバーで育つ間も、ミラーの姓を捨てなかった。イラリアとデイガンや村人たちの間柄は、あまり親しいものではなかった。母のこと、そしてイラリアが孤児になった事情を話したがらない彼らの態度が、あらゆる付き合いに陰鬱な空気を漂わせていた。イラリアはその問題から逃げ、ウェスト・ハーバー周辺の沼へ入りびたるようになった。どういうわけか、それがデイガンの中に、父親らしいとまではいかなくとも、導こうとする気持ちを呼び起こし、イラリアに弓術と野外で生き抜くためのささやかな技を教えた。
+localvault\ilariamiller1.bic		/Description	イラリアは母のことをよく知らないが、ウェスト・ハーバーで育つ間も、ミラーの姓を捨てなかった。イラリアとデイガンや村人たちの間柄は、あまり親しいものではなかった。母のこと、そしてイラリアが孤児になった事情を話したがらない彼らの態度が、あらゆる付き合いに陰鬱な空気を漂わせていた。イラリアはその問題から逃げ、ウェスト・ハーバー周辺の沼へ入りびたるようになった。どういうわけか、それがデイガンの中に、父親らしいとまではいかなくとも、導こうとする気持ちを呼び起こし、イラリアに弓術と野外で生き抜くためのささやかな技を教えた。
+localvault\joannathrice-blessed.bic		/Description	ジョアンナの人生は困難だが、恵まれたものだった。ソード・コーストの森のはずれに置き去りにされたが、超自然的とも思える幸運の最初の兆しは、木こりに助けられたことだった。木こりとその妻に愛され育てられ、幸せな子ども時代を過ごした。だが十代の初めに、村を重い病が襲い、彼女以外の住人がみな死んだ。再びひとりになった彼女は死者の沼へ旅し、そこで最近、神に授かった幸運が魔法の才として開花した。
+localvault\joannathrice-blessed1.bic		/Description	ジョアンナの人生は困難だが、恵まれたものだった。ソード・コーストの森のはずれに置き去りにされたが、超自然的とも思える幸運の最初の兆しは、木こりに助けられたことだった。木こりとその妻に愛され育てられ、幸せな子ども時代を過ごした。だが十代の初めに、村を重い病が襲い、彼女以外の住人がみな死んだ。再びひとりになった彼女は死者の沼へ旅し、そこで最近、神に授かった幸運が魔法の才として開花した。
+localvault\mariccawater-bearer1.bic		/Description	人間の中でハーフオークとして育つのは、とくにエルフの養子としてとなればなおさら、楽なことではない。マリッカは、母が自らの意思で、オークの部族の最後の一人の子を産んだことは知っているが、デイガンから聞き出せたのはそれだけだ。あいにく、ウェスト・ハーバーのほかの子どもたちもその事実を知っていた。マリッカは外見と血筋のせいで、絶えずいじめられ、嫌がらせを受けて育った。成長すると、並外れた体格と力、そして怒りやすさが、容易に他人を怯えさせることに気づいた。静けさと平穏がほしくて、低いうなり声と牙を見せる威嚇で村人を遠ざけた。恐ろしい乱暴者との評判を得ると、人々は彼女をそっとしておくようになった。マリッカの荒々しい外見の下には、優しい心がある。誰かが理由を問わずいじめられるのを嫌い、苦しめられている者の助けにすぐに駆けつける。
+localvault\mariccawaterbearer.bic		/Description	人間の中でハーフオークとして育つのは、とくにエルフの養子としてとなればなおさら、楽なことではない。マリッカは、母が自らの意思で、オークの部族の最後の一人の子を産んだことは知っているが、デイガンから聞き出せたのはそれだけだ。あいにく、ウェスト・ハーバーのほかの子どもたちもその事実を知っていた。マリッカは外見と血筋のせいで、絶えずいじめられ、嫌がらせを受けて育った。成長すると、並外れた体格と力、そして怒りやすさが、容易に他人を怯えさせることに気づいた。静けさと平穏がほしくて、低いうなり声と牙を見せる威嚇で村人を遠ざけた。恐ろしい乱暴者との評判を得ると、人々は彼女をそっとしておくようになった。マリッカの荒々しい外見の下には、優しい心がある。誰かが理由を問わずいじめられるのを嫌い、苦しめられている者の助けにすぐに駆けつける。
+localvault\quinnoaks.bic		/Description	クインは昔から興奮しやすい。子どものころは、小さな足の許すかぎりの速さでウェスト・ハーバーを駆けまわった。新しい発見はなんでも誰かに伝えたかった。蝶、珍しい花、道を来る見知らぬ旅人――どれも村人全員に伝える<i>必要</i>があった。デイガンをはじめ村人たちは、ひっきりなしのおしゃべりにすぐ飽きたので、クインはより良い反応を得ようと話を盛るようになった。蝶は驚くほど色とりどりになり、花には歯が生え、新しい旅人は実は邪悪なアンデッドの司祭だった。もう誰もクインの話を信じないが、ほとんどの村人は面白がって聞いている。当然ながら、口の堅いデイガンだけは、いまだに面白がってくれない。
+localvault\quinnoaks1.bic		/Description	クインは昔から興奮しやすい。子どものころは、小さな足の許すかぎりの速さでウェスト・ハーバーを駆けまわった。新しい発見はなんでも誰かに伝えたかった。蝶、珍しい花、道を来る見知らぬ旅人――どれも村人全員に伝える<i>必要</i>があった。デイガンをはじめ村人たちは、ひっきりなしのおしゃべりにすぐ飽きたので、クインはより良い反応を得ようと話を盛るようになった。蝶は驚くほど色とりどりになり、花には歯が生え、新しい旅人は実は邪悪なアンデッドの司祭だった。もう誰もクインの話を信じないが、ほとんどの村人は面白がって聞いている。当然ながら、口の堅いデイガンだけは、いまだに面白がってくれない。
+localvault\riliadeladalmer.bic		/Description	ソード・コーストにエルフは珍しくないが、リリアド・エラダルマーは、ウェスト・ハーバーの村に二人しかいないうちの一人だ。孤児となり、村にもう一人しかいないエルフに育てられたリリアドは、人間社会を見下して暮らしている。デイガンはエルフの文化と社会についてリリアドに長々と語り、その話が若いハーフエルフの頭をのぼせさせた。周囲の人間のほとんどを、不器用で盲目で愚かなのろまだと見ている。エルフの姓を名乗り、誰かが発音を間違えるたびに目を回し、鼻を鳴らす機会を逃さない。反人間の演説をしていないときは、たいてい魔法の研究に打ち込み、ウェスト・ハーバーから出ることばかり考えている。
+localvault\riliadeladalmer1.bic		/Description	ソード・コーストにエルフは珍しくないが、リリアド・エラダルマーは、ウェスト・ハーバーの村に二人しかいないうちの一人だ。孤児となり、村にもう一人しかいないエルフに育てられたリリアドは、人間社会を見下して暮らしている。デイガンはエルフの文化と社会についてリリアドに長々と語り、その話が若いハーフエルフの頭をのぼせさせた。周囲の人間のほとんどを、不器用で盲目で愚かなのろまだと見ている。エルフの姓を名乗り、誰かが発音を間違えるたびに目を回し、鼻を鳴らす機会を逃さない。反人間の演説をしていないときは、たいてい魔法の研究に打ち込み、ウェスト・ハーバーから出ることばかり考えている。
+localvault\stangallightbender.bic		/Description	スタンガルがどうやってウェスト・ハーバーに来たのか、本人にも養父にも、事情はずっと明らかでない。若いころは、ひどい偏見と不信の目で見られた。奇妙な外見と魔法の素質は、ほかの村人から攻撃の的にされることが多かった。人々がいつも最悪を予想するので、彼は立派で信頼できる人間であろうと、できるかぎり努めた。旅人が時おりスタンガルに驚くことはあるが、いまでは村人のほとんどが彼を身内として扱っている。
+localvault\stangallightbender1.bic		/Description	スタンガルがどうやってウェスト・ハーバーに来たのか、本人にも養父にも、事情はずっと明らかでない。若いころは、ひどい偏見と不信の目で見られた。奇妙な外見と魔法の素質は、ほかの村人から攻撃の的にされることが多かった。人々がいつも最悪を予想するので、彼は立派で信頼できる人間であろうと、できるかぎり努めた。旅人が時おりスタンガルに驚くことはあるが、いまでは村人のほとんどが彼を身内として扱っている。
+localvault\tristanfisher.bic		/Description	村人のほとんどはトリスタンを好いているが、ウェスト・ハーバーの女性のそばに置くことを信用する者はほとんどいない。女性がいると、彼は自分を抑えられないようだ。養父デイガンは、トリスタンの獣じみた振る舞いを全面的に認めていない。困ったことに、ウェスト・ハーバーの女たちの多くは、トリスタンの超自然的な力が色恋沙汰と結びついているという話に興味を引かれている。デイガンとトリスタンはそろって、その大げさな噂を打ち消そうとするが、否定すればするほどトリスタンの恋愛沙汰は盛り上がるばかりだ。
+localvault\tristanfisher1.bic		/Description	村人のほとんどはトリスタンを好いているが、ウェスト・ハーバーの女性のそばに置くことを信用する者はほとんどいない。女性がいると、彼は自分を抑えられないようだ。養父デイガンは、トリスタンの獣じみた振る舞いを全面的に認めていない。困ったことに、ウェスト・ハーバーの女たちの多くは、トリスタンの超自然的な力が色恋沙汰と結びついているという話に興味を引かれている。デイガンとトリスタンはそろって、その大げさな噂を打ち消そうとするが、否定すればするほどトリスタンの恋愛沙汰は盛り上がるばかりだ。
+localvault\ysanstillheart.bic		/Description	デイガンの養い子として育ったイサンは、ほとんど温かさや愛情を受けなかった。おそらくその反動で、イサンは並外れて社交的になった。歌の才に恵まれ、魅力的な物腰と優雅な容姿をもつこの若いエルフには、村の外にまで多くの女性の崇拝者がいる。デイガンは、イサンの好色な振る舞いをけっして認めていないが、年長のエルフの苛立ちは、かえってイサンをますます派手な女遊びへと駆り立てる。デイガンとの問題はあれど、イサンは意地の悪い人間ではなく、あまり多くの心を傷つけないよう気をつけている。
+localvault\ysanstillheart1.bic		/Description	デイガンの養い子として育ったイサンは、ほとんど温かさや愛情を受けなかった。おそらくその反動で、イサンは並外れて社交的になった。歌の才に恵まれ、魅力的な物腰と優雅な容姿をもつこの若いエルフには、村の外にまで多くの女性の崇拝者がいる。デイガンは、イサンの好色な振る舞いをけっして認めていないが、年長のエルフの苛立ちは、かえってイサンをますます派手な女遊びへと駆り立てる。デイガンとの問題はあれど、イサンは意地の悪い人間ではなく、あまり多くの心を傷つけないよう気をつけている。

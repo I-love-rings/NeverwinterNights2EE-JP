@@ -1,0 +1,58 @@
+# UI XML の置換表（対象\t原文\t訳文）。tools\make_ui_rules.py で作る。
+ui\default\optionscreen.xml	name="SAVES_SETTINGS_TEXT" text="Saves Settings"	name="SAVES_SETTINGS_TEXT" text="セーブの設定"
+ui\default\optionscreen.xml	name="CHECK_SWITCH_SAVES_PARENT_PATH_TEXT" text="Switch Saves Parent Path"	name="CHECK_SWITCH_SAVES_PARENT_PATH_TEXT" text="セーブの保存先を切り替える"
+ui\default\optionscreen.xml	name="UISCALE_TEXT" text="UI SCALE"	name="UISCALE_TEXT" text="UI の大きさ"
+ui\default\optionscreen.xml	name="EEUISCALE_TEXT" text="EE UI SCALE"	name="EEUISCALE_TEXT" text="EE UI の大きさ"
+ui\default\optionscreen.xml	name="CONTROL_FONT_SCALE_TEXT" text="CONTROL FONT SCALE"	name="CONTROL_FONT_SCALE_TEXT" text="操作画面の文字の大きさ"
+ui\default\optionscreen.xml	name="DIALOG_FONT_SCALE_TEXT" text="DIALOG FONT SCALE"	name="DIALOG_FONT_SCALE_TEXT" text="会話の文字の大きさ"
+ui\default\optionscreen.xml	name="FORCE_EE_UI_OPTIONS_TEXT" text="FORCE EE UI"	name="FORCE_EE_UI_OPTIONS_TEXT" text="EE UI を常に使う"
+ui\default\optionscreen.xml	name="CHECK_FORCE_EE_UI_TEXT" text="FORCE EE UI"	name="CHECK_FORCE_EE_UI_TEXT" text="EE UI を常に使う"
+ui\default\optionscreen.xml	name="PLAYER_NAME_EDIT_TEXT" text="PLAYER NAME"	name="PLAYER_NAME_EDIT_TEXT" text="プレイヤー名"
+ui\default\optionscreen.xml	name="MOVEMENT_SENSETIVITY_TEXT" text="Movement sensetivity"	name="MOVEMENT_SENSETIVITY_TEXT" text="移動の感度"
+ui\default\optionscreen.xml	name="CAMERA_SENSETIVITY_TEXT" text="Camera sensetivity"	name="CAMERA_SENSETIVITY_TEXT" text="カメラの感度"
+ui\default\optionscreen.xml	name="GAMEPAD_INVERSION_TEXT" text="Axis Inversion on controller"	name="GAMEPAD_INVERSION_TEXT" text="コントローラーの軸の反転"
+ui\default\optionscreen.xml	name="CHECK_GAMEPAD_X_INVERSION_TEXT" text="X-Axis inversion on controller"	name="CHECK_GAMEPAD_X_INVERSION_TEXT" text="コントローラーの X 軸を反転"
+ui\default\optionscreen.xml	name="CHECK_GAMEPAD_Y_INVERSION_TEXT" text="Y-Axis inversion on controller"	name="CHECK_GAMEPAD_Y_INVERSION_TEXT" text="コントローラーの Y 軸を反転"
+ui\default\optionscreen.xml	name="MISC_OPTIONS_LANGUAGE" text="Language"	name="MISC_OPTIONS_LANGUAGE" text="言語"
+ui\default\optionscreen_dbg.xml	name="SAVES_SETTINGS_TEXT" text="Saves Settings"	name="SAVES_SETTINGS_TEXT" text="セーブの設定"
+ui\default\optionscreen_dbg.xml	name="CHECK_SWITCH_SAVES_PARENT_PATH_TEXT" text="Switch Saves Parent Path"	name="CHECK_SWITCH_SAVES_PARENT_PATH_TEXT" text="セーブの保存先を切り替える"
+ui\default\optionscreen_dbg.xml	name="UISCALE_TEXT" text="UI SCALE"	name="UISCALE_TEXT" text="UI の大きさ"
+ui\default\optionscreen_dbg.xml	name="FORCE_EE_UI_OPTIONS_TEXT" text="FORCE EE UI"	name="FORCE_EE_UI_OPTIONS_TEXT" text="EE UI を常に使う"
+ui\default\optionscreen_dbg.xml	name="CHECK_FORCE_EE_UI_TEXT" text="FORCE EE UI"	name="CHECK_FORCE_EE_UI_TEXT" text="EE UI を常に使う"
+ui\default\optionscreen_dbg.xml	name="PLAYER_NAME_EDIT_TEXT" text="PLAYER NAME"	name="PLAYER_NAME_EDIT_TEXT" text="プレイヤー名"
+ui\default\optionscreen_dbg.xml	name="MOVEMENT_SENSETIVITY_TEXT" text="Movement sensetivity"	name="MOVEMENT_SENSETIVITY_TEXT" text="移動の感度"
+ui\default\optionscreen_dbg.xml	name="CAMERA_SENSETIVITY_TEXT" text="Camera sensetivity"	name="CAMERA_SENSETIVITY_TEXT" text="カメラの感度"
+ui\default\optionscreen_dbg.xml	name="GAMEPAD_INVERSION_TEXT" text="Axis Inversion on controller"	name="GAMEPAD_INVERSION_TEXT" text="コントローラーの軸の反転"
+ui\default\optionscreen_dbg.xml	name="CHECK_GAMEPAD_X_INVERSION_TEXT" text="X-Axis inversion on controller"	name="CHECK_GAMEPAD_X_INVERSION_TEXT" text="コントローラーの X 軸を反転"
+ui\default\optionscreen_dbg.xml	name="CHECK_GAMEPAD_Y_INVERSION_TEXT" text="Y-Axis inversion on controller"	name="CHECK_GAMEPAD_Y_INVERSION_TEXT" text="コントローラーの Y 軸を反転"
+ui\default\optionscreen_dbg.xml	name="MISC_OPTIONS_LANGUAGE" text="Language"	name="MISC_OPTIONS_LANGUAGE" text="言語"
+ui\default\optionscreen_dbg.xml	text="DEBUG OPTIONS"	text="デバッグ設定"
+ui\default\modsscreen.xml	name="DOWNLOAD" text="Download"	name="DOWNLOAD" text="ダウンロード"
+ui\default\modsscreen.xml	name="DELETE" text="Delete"	name="DELETE" text="削除"
+ui\default\modsscreen.xml	name="TITLE" text="MODS"	name="TITLE" text="MOD"
+ui\default\modsscreen.xml	name="STATUS" text="Not Installed"	name="STATUS" text="未インストール"
+ui\default\partychat.xml	name="speakername" text="Speaker Name"	name="speakername" text="話者名"
+ui\default\partychat_ol.xml	name="speakername" text="Speaker Name"	name="speakername" text="話者名"
+ui\default\playermenu_popup.xml	name="CHAT_TOGGLE_BUTTON" x="43" y="315" text="Player Chat"	name="CHAT_TOGGLE_BUTTON" x="43" y="315" text="プレイヤー・チャット"
+ui\default\worldmapnx2.xml	name="MARKET_OPEN" x=206 y=0 text="Market"	name="MARKET_OPEN" x=206 y=0 text="市場"
+ui\default\enhanced\ee_eulascreen.xml	name="TITLE_TEXT" text="EULA"	name="TITLE_TEXT" text="使用許諾契約"
+ui\default\enhanced\ee_cheatmenu.xml	name='COLLAPSE_PROMPT' style='EE_MENU_PROMPT_BUTTON' ClickHotkey='UI_ACTIVATE' text='UNEXPAND'	name='COLLAPSE_PROMPT' style='EE_MENU_PROMPT_BUTTON' ClickHotkey='UI_ACTIVATE' text='折りたたむ'
+ui\default\enhanced\ee_give_spell_cheat.xml	name='COLLAPSE_PROMPT'   x="ALIGN_LEFT"  y="ALIGN_TOP"  width='250' height='60'  \r\n\t\t\t\tClickHotkey='UI_ACTIVATE' inputmodebehaviour='3' text="COLLAPSE"	name='COLLAPSE_PROMPT'   x="ALIGN_LEFT"  y="ALIGN_TOP"  width='250' height='60'  \r\n\t\t\t\tClickHotkey='UI_ACTIVATE' inputmodebehaviour='3' text="折りたたむ"
+ui\default\enhanced\ee_give_spell_cheat.xml	name='RM_PROMPT' x="ALIGN_LEFT"  y="ALIGN_TOP"  width='250' height='60'  \r\n\t\t\t\tClickHotkey='UI_ACTIVATE' inputmodebehaviour='3'  text="REMOVE SPELL"	name='RM_PROMPT' x="ALIGN_LEFT"  y="ALIGN_TOP"  width='250' height='60'  \r\n\t\t\t\tClickHotkey='UI_ACTIVATE' inputmodebehaviour='3'  text="呪文を外す"
+ui\default\enhanced\ee_character_creation.xml	text='DETAILS'	text='詳細'
+ui\default\enhanced\ee_ig_character_creation.xml	text='DETAILS'	text='詳細'
+ui\default\enhanced\ee_levelup.xml	text='DETAILS'	text='詳細'
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	WARNING! POTENTIAL PHOTOSENSITIVITY TRIGGERS.\r\nREAD BEFORE PLAYING.	警告：光過敏性発作を起こすおそれがあります。\r\nプレイする前にお読みください。
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	This game contains sequences of rapidly flashing lights and patterns which may affect players with photosensitive epilepsy or other photosensitive conditions.	このゲームには、すばやく点滅する光や模様の場面があり、光過敏性てんかんなど光に敏感な体質の方に影響を与えるおそれがあります。
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	If you have an epileptic condition or have had seizures of any kind, consult your physician prior to playing.	てんかんの持病がある方や、これまでに発作を起こしたことがある方は、プレイする前に医師に相談してください。
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	Safety Precautions:	安全のために：
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	If you experience dizziness, altered vision, eye or muscle twitches, loss of awareness, disorientation, any involuntary movement, or convulsions while playing, IMMEDIATELY discontinue play and consult a doctor.	プレイ中に、めまい、視覚の異常、目や筋肉のけいれん、意識の喪失、見当識の喪失、意図しない体の動き、ひきつけなどが起きたときは、ただちにプレイをやめて医師の診察を受けてください。
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	Play in a well-lit room and take regular breaks	明るい部屋でプレイし、定期的に休憩してください
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	Avoid playing when you are tired or need sleep	疲れているときや眠いときはプレイを控えてください
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	By playing the game, you acknowledge and accept the risks related to photosensitive triggers and agree that Aspyr Media is not liable for any health reactions that may occur as a result of playing this game.	このゲームをプレイすることで、光過敏性の誘因にかかわる危険を理解して受け入れ、このゲームのプレイによって生じうる健康上の反応について Aspyr Media が責任を負わないことに同意したものとみなされます。
+ui\default\enhanced\bootscreen\ee_bootscreen.xml	DUNGEONS & DRAGONS is a trademark of Wizards of the Coast LLC and is used with permission.	DUNGEONS & DRAGONS は Wizards of the Coast LLC の商標であり、許諾を得て使用しています。
+ui\default\enhanced\ee_bootscreen.xml	DUNGEONS &amp; DRAGONS is a trademark of Wizards of the Coast LLC and is used with permission.	DUNGEONS &amp; DRAGONS は Wizards of the Coast LLC の商標であり、許諾を得て使用しています。
+ui\default\enhanced\ee_cutscene.xml	name="toplistboxtext" align="center"	name="toplistboxtext" align="left"
+ui\default\enhanced\ee_cutscene.xml	name="bottomlistboxtext" align="center"	name="bottomlistboxtext" align="left"
+ui\default\enhanced\ee_loading_area.xml	sizetofit=true align=center color='E6E4D0'	sizetofit=true align=left color='E6E4D0'
+ui\default\enhanced\ee_loading_module.xml	sizetofit=true align=center color='E6E4D0'	sizetofit=true align=left color='E6E4D0'

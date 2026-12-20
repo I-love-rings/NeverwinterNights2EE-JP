@@ -1,0 +1,50 @@
+# 時計の表示を日本語の並びにする（tools\make_ncs.py が作る）。対象<TAB>位置<TAB>元<TAB>新（16 進）
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	8322	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	8592	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	8617	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	8689	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	9564	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	9619	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x1\k_mod_hb.ncs	9666	0500005c01	0500005c0104050003e697a51423
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	3054	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	3887	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	3912	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	3984	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	4859	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	4914	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x1\k_mod_pc_loaded.ncs	4961	0500005c01	0500005c0104050003e697a51423
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348030	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348085	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348132	0500005c01	0500005c0104050003e697a51423
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348636	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348661	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348733	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x2\gui_enc_ignore.ncs	348950	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	542701	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	542756	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	542803	0500005c01	0500005c0104050003e697a51423
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	543307	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	543332	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	543404	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x2\gui_market_accept.ncs	543621	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	6563	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	6833	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	6858	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	6930	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	7805	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	7860	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x2\k_mod_hb.ncs	7907	0500005c01	0500005c0104050003e697a51423
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	3338	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	4171	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	4196	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	4268	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	5143	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	5198	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x2\k_mod_pc_loaded.ncs	5245	0500005c01	0500005c0104050003e697a51423
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	10809	040300000001	040300000005
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	11642	04050003202d20	04050000
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	11667	0301fffffff400040403000000000301fffffff40004050000ef0214230101fffffff000041b00fffffffc	
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	11739	0500005c01	0500005c0104050003e699821423
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	12614	0405000120	04050003e5b9b4
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	12669	0405000120	04050006e381aee69c88
+campaigns\neverwinter nights 2 campaign_x2\nx2_ol_client_enter.ncs	12716	0500005c01	0500005c0104050003e697a51423

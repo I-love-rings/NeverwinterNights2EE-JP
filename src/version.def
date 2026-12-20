@@ -1,0 +1,19 @@
+LIBRARY version
+EXPORTS
+    GetFileVersionInfoA=px_1 @1
+    GetFileVersionInfoByHandle=px_2 @2
+    GetFileVersionInfoExA=px_3 @3
+    GetFileVersionInfoExW=px_4 @4
+    GetFileVersionInfoSizeA=px_5 @5
+    GetFileVersionInfoSizeExA=px_6 @6
+    GetFileVersionInfoSizeExW=px_7 @7
+    GetFileVersionInfoSizeW=px_8 @8
+    GetFileVersionInfoW=px_9 @9
+    VerFindFileA=px_10 @10
+    VerFindFileW=px_11 @11
+    VerInstallFileA=px_12 @12
+    VerInstallFileW=px_13 @13
+    VerLanguageNameA=px_14 @14
+    VerLanguageNameW=px_15 @15
+    VerQueryValueA=px_16 @16
+    VerQueryValueW=px_17 @17

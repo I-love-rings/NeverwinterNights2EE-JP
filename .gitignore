@@ -1,0 +1,33 @@
+# 公開するものだけを並べる。ゲームのデータ・英語の原文を含む作業ファイル（work/ の大半、orig/）、
+# 控え（backup/）、テスト（test/）、ビルドの中間物と出力（build/ のうち訳の表以外。配布物は Releases に置く）は公開しない
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/build.bat
+!/src/
+!/package/
+/package/*
+!/package/README.txt
+!/package/install.bat
+!/package/uninstall.bat
+!/text/
+/text/*
+!/text/ui.tsv
+!/text/用語集_NWN2.tsv
+!/text/文体ガイド.md
+!/work/
+/work/*
+!/work/ts_build.tsv
+!/tools/
+/tools/*
+!/tools/*.py
+!/tools/*.ps1
+!/build/
+/build/*
+!/build/nwn2jp/
+/build/nwn2jp/*
+!/build/nwn2jp/tlk.tsv
+!/build/nwn2jp/gff.tsv
+!/build/nwn2jp/ncs.tsv

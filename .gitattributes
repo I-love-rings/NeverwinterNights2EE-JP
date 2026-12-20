@@ -1,0 +1,2 @@
+# 改行はそのまま保つ（.bat・README.txt は CRLF、配布物と同じバイトにする）
+* -text
