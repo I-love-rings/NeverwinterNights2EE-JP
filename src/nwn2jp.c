@@ -4,7 +4,8 @@
  * ゲームのファイルは書き換えず、nwn2.exe がファイルを開くときに
  *   - 訳した TLK（ユーザーの英語の TLK に nwn2jp\tlk.tsv の訳を当てて nwn2jp\cache\lang\... に作る）
  *   - 日本語フォント（Windows のフォントフォルダの BIZ UDP明朝 Medium。TTC から取り出した TTF を nwn2jp\cache\fonts に作る）
- *   - 原本に置換表を当てて作った UI XML・campaign.cam・作成済みキャラクター（.bic）・モジュール・時計のスクリプト（.ncs）（nwn2jp\cache\...）
+ *   - 原本に置換表を当てて作った UI XML・campaign.cam・作成済みキャラクター（.bic）・モジュール・時計のスクリプト（.ncs）・
+ *     仲間の元データ（data\templates*.zip の使い魔の名前）（nwn2jp\cache\...）
  * へ差し替える。読み取り専用の open だけを差し替える。
  * nwn2jp を消すか version.dll を消せば英語に戻る。
  */
@@ -35,6 +36,7 @@ static HANDLE g_logh = INVALID_HANDLE_VALUE;
 static WCHAR g_fontR[MAX_PATH] = L"BIZ-UDMinchoM.ttc";   /* フォントのファイル名（nwn2jp\fonts → ユーザーのフォント → Windows\Fonts の順に探す） */
 static WCHAR g_fontB[MAX_PATH] = L"";                    /* 太字用（空なら FontRegular と同じ） */
 static WCHAR g_face[128] = L"BIZ UDPMincho Medium";      /* TTC のときに取り出す書体の名前 */
+static int g_hinting;            /* 0 ならフォントの字ごとのヒンティング命令を止める（FreeType で「ロ」の上の線が消える大きさがあるため） */
 static FILETIME g_rules_time;    /* 置換表の新しいほうの更新時刻        */
 static HMODULE g_self;
 
@@ -153,6 +155,7 @@ static int write_all(const WCHAR *p, const uint8_t *b, size_t n)
 /* 置換表                                                               */
 /*  nwn2jp\ui.tsv  : 対象<TAB>原文<TAB>訳文   （UI XML の文字列置換）    */
 /*  nwn2jp\gff.tsv : 対象<TAB>リソース<TAB>フィールド<TAB>訳文            */
+/*    （リソースは ERF なら "名前.拡張子"、ZIP なら中のパス。単体の GFF は空） */
 /*  対象はゲームフォルダからの相対パス。localization\<言語>\ は lang\ と書く。 */
 /*  \t \n \\ を書ける。# で始まる行は注記。                                */
 /* ------------------------------------------------------------------ */
@@ -257,7 +260,7 @@ static uint8_t *apply_text(const WCHAR *target, uint8_t *src, size_t len, size_t
     return cur;
 }
 
-/* ---- GFF V3.2: CExoLocString の差し替え ---- */
+/* ---- GFF V3.2: CExoLocString・CExoString の差し替え ---- */
 static uint32_t rd32(const uint8_t *p) { return p[0] | (p[1] << 8) | (p[2] << 16) | ((uint32_t)p[3] << 24); }
 static void wr32(uint8_t *p, uint32_t v) { p[0] = (uint8_t)v; p[1] = (uint8_t)(v >> 8); p[2] = (uint8_t)(v >> 16); p[3] = (uint8_t)(v >> 24); }
 
@@ -294,7 +297,7 @@ static long gff_field(Gff *g, uint32_t s, const char *label, size_t ll)
     return -1;
 }
 
-/* "/A/B[3]/C" を解いて CExoLocString のフィールド番号を返す */
+/* "/A/B[3]/C" を解いて CExoLocString（12）か CExoString（10）のフィールド番号を返す */
 static long gff_resolve(Gff *g, const char *path)
 {
     uint32_t s = 0;
@@ -317,7 +320,7 @@ static long gff_resolve(Gff *g, const char *path)
             if (type != 14) return -1;
             s = data;
         } else {
-            return type == 12 ? fi : -1;
+            return (type == 12 || type == 10) ? fi : -1;
         }
         p = *e ? e + 1 : e;
     }
@@ -335,7 +338,17 @@ static uint8_t *apply_gff(const WCHAR *target, const char *res, const uint8_t *s
         if (lstrcmpW(r->target, target) || strcmp(r->res, res)) continue;
         long fi = gff_resolve(&g, r->a);
         if (fi < 0) { logw(L"GFF置換 該当なし: %s 規則 %d", target, i + 1); continue; }
-        uint32_t off = rd32(g.b + g.fo + fi * 12 + 8);
+        uint32_t ftype = rd32(g.b + g.fo + fi * 12), off = rd32(g.b + g.fo + fi * 12 + 8);
+        if (ftype == 10) {                      /* CExoString：長さ＋文字列（使い魔の名前など） */
+            if ((uint64_t)off + 4 > g.fds) continue;
+            size_t sz = 4 + r->blen;
+            uint8_t *bl = xalloc(sz);
+            wr32(bl, (uint32_t)r->blen); memcpy(bl + 4, r->b, r->blen);
+            if (n == cap) { cap = cap ? cap * 2 : 16; fis = xrealloc(fis, cap * sizeof(long)); blobs = xrealloc(blobs, cap * sizeof(void *)); blen = xrealloc(blen, cap * sizeof(size_t)); }
+            fis[n] = fi; blobs[n] = bl; blen[n] = sz; n++; add += sz;
+            r->hits++;
+            continue;
+        }
         if ((uint64_t)off + 12 > g.fds) continue;
         const uint8_t *ls = g.b + g.fdo + off;
         uint32_t strref = rd32(ls + 4), cnt = rd32(ls + 8);
@@ -427,6 +440,232 @@ static uint8_t *apply_erf(const WCHAR *target, const uint8_t *src, size_t len, s
     return o;
 }
 
+/* ---- ZIP（data\templates*.zip）：該当する項目だけを展開して GFF の規則を当て、無圧縮で入れ直す ---- */
+static uint16_t rd16(const uint8_t *p) { return (uint16_t)(p[0] | (p[1] << 8)); }
+static void wr16(uint8_t *p, uint16_t v) { p[0] = (uint8_t)v; p[1] = (uint8_t)(v >> 8); }
+
+static uint32_t crc32_of(const uint8_t *p, size_t n)
+{
+    static uint32_t tab[256]; static int ready;
+    if (!ready) {
+        for (uint32_t i = 0; i < 256; i++) { uint32_t c = i; for (int k = 0; k < 8; k++) c = (c & 1) ? 0xEDB88320u ^ (c >> 1) : c >> 1; tab[i] = c; }
+        ready = 1;
+    }
+    uint32_t c = 0xFFFFFFFFu;
+    while (n--) c = tab[(c ^ *p++) & 0xFF] ^ (c >> 8);
+    return c ^ 0xFFFFFFFFu;
+}
+
+/* raw deflate（RFC 1951）の展開。出力の大きさ（zip の見出しの値）がちょうど合うときだけ返す */
+typedef struct { const uint8_t *s, *e; uint32_t bb; int bc; uint8_t *o; size_t on, oc; int err; } Inf;
+typedef struct { uint16_t cnt[16]; uint16_t sym[288]; } Huff;
+
+static int inf_bits(Inf *z, int n)
+{
+    while (z->bc < n) {
+        if (z->s >= z->e) { z->err = 1; return 0; }
+        z->bb |= (uint32_t)*z->s++ << z->bc; z->bc += 8;
+    }
+    int v = (int)(z->bb & ((1u << n) - 1));
+    z->bb >>= n; z->bc -= n;
+    return v;
+}
+
+static void huff_build(Huff *h, const uint8_t *len, int n)
+{
+    uint16_t offs[16];
+    memset(h->cnt, 0, sizeof(h->cnt));
+    for (int i = 0; i < n; i++) h->cnt[len[i]]++;
+    h->cnt[0] = 0;
+    offs[1] = 0;
+    for (int i = 1; i < 15; i++) offs[i + 1] = (uint16_t)(offs[i] + h->cnt[i]);
+    for (int i = 0; i < n; i++) if (len[i]) h->sym[offs[len[i]]++] = (uint16_t)i;
+}
+
+static int huff_dec(Inf *z, const Huff *h)
+{
+    int code = 0, first = 0, idx = 0;
+    for (int l = 1; l < 16; l++) {
+        code |= inf_bits(z, 1);
+        if (z->err) return -1;
+        int c = h->cnt[l];
+        if (code - c < first) return h->sym[idx + (code - first)];
+        idx += c; first += c; first <<= 1; code <<= 1;
+    }
+    z->err = 1;
+    return -1;
+}
+
+static uint8_t *inflate_raw(const uint8_t *src, size_t sl, size_t ol)
+{
+    static const uint16_t lbase[29] = {3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258};
+    static const uint8_t lext[29] = {0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0};
+    static const uint16_t dbase[30] = {1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073,
+                                       4097, 6145, 8193, 12289, 16385, 24577};
+    static const uint8_t dext[30] = {0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13};
+    static const uint8_t order[19] = {16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15};
+    Inf z; memset(&z, 0, sizeof(z));
+    z.s = src; z.e = src + sl; z.o = xalloc(ol); z.oc = ol;
+    Huff lh, dh;
+    int last = 0;
+    while (!last && !z.err) {
+        last = inf_bits(&z, 1);
+        int type = inf_bits(&z, 2);
+        if (z.err) break;
+        if (type == 0) {                         /* 無圧縮の区画 */
+            z.bb = 0; z.bc = 0;
+            if (z.e - z.s < 4) { z.err = 1; break; }
+            size_t n = rd16(z.s);
+            if ((uint16_t)~rd16(z.s + 2) != n || (size_t)(z.e - z.s - 4) < n || z.oc - z.on < n) { z.err = 1; break; }
+            memcpy(z.o + z.on, z.s + 4, n); z.s += 4 + n; z.on += n;
+            continue;
+        }
+        if (type == 3) { z.err = 1; break; }
+        uint8_t lens[320];
+        int nl = 288, nd = 30;
+        if (type == 1) {                         /* 固定ハフマン */
+            for (int i = 0; i < 144; i++) lens[i] = 8;
+            for (int i = 144; i < 256; i++) lens[i] = 9;
+            for (int i = 256; i < 280; i++) lens[i] = 7;
+            for (int i = 280; i < 288; i++) lens[i] = 8;
+            for (int i = 0; i < 30; i++) lens[288 + i] = 5;
+        } else {                                 /* 動的ハフマン */
+            nl = inf_bits(&z, 5) + 257; nd = inf_bits(&z, 5) + 1;
+            int nc = inf_bits(&z, 4) + 4;
+            if (nl > 286 || nd > 30) { z.err = 1; break; }
+            uint8_t cl[19]; memset(cl, 0, sizeof(cl));
+            for (int i = 0; i < nc; i++) cl[order[i]] = (uint8_t)inf_bits(&z, 3);
+            Huff ch; huff_build(&ch, cl, 19);
+            int i = 0;
+            while (i < nl + nd && !z.err) {
+                int sym = huff_dec(&z, &ch);
+                if (sym < 0) break;
+                if (sym < 16) { lens[i++] = (uint8_t)sym; continue; }
+                int rep, val = 0;
+                if (sym == 16) { if (!i) { z.err = 1; break; } val = lens[i - 1]; rep = 3 + inf_bits(&z, 2); }
+                else if (sym == 17) rep = 3 + inf_bits(&z, 3);
+                else rep = 11 + inf_bits(&z, 7);
+                if (i + rep > nl + nd) { z.err = 1; break; }
+                while (rep--) lens[i++] = (uint8_t)val;
+            }
+            if (z.err) break;
+            memmove(lens + 288, lens + nl, nd);   /* 距離の符号の長さを 288 からに置き直す */
+        }
+        huff_build(&lh, lens, nl);
+        huff_build(&dh, lens + 288, nd);
+        for (;;) {
+            int sym = huff_dec(&z, &lh);
+            if (sym < 0) break;
+            if (sym < 256) {
+                if (z.on >= z.oc) { z.err = 1; break; }
+                z.o[z.on++] = (uint8_t)sym;
+                continue;
+            }
+            if (sym == 256) break;
+            sym -= 257;
+            if (sym >= 29) { z.err = 1; break; }
+            size_t n = lbase[sym] + inf_bits(&z, lext[sym]);
+            int ds = huff_dec(&z, &dh);
+            if (ds < 0 || ds >= 30) { z.err = 1; break; }
+            size_t dist = dbase[ds] + inf_bits(&z, dext[ds]);
+            if (z.err || dist > z.on || z.oc - z.on < n) { z.err = 1; break; }
+            for (size_t k = 0; k < n; k++, z.on++) z.o[z.on] = z.o[z.on - dist];
+        }
+    }
+    if (z.err || z.on != ol) { xfree(z.o); return NULL; }
+    return z.o;
+}
+
+static uint8_t *apply_zip(const WCHAR *target, const uint8_t *src, size_t len, size_t *olen)
+{
+    if (len < 22) return NULL;
+    size_t eo = len - 22, lim = len > 22 + 65535 ? len - 22 - 65535 : 0;
+    while (rd32(src + eo) != 0x06054b50u) { if (eo == lim) return NULL; eo--; }
+    uint32_t cnt = rd16(src + eo + 10), cdsz = rd32(src + eo + 12), cdo = rd32(src + eo + 16);
+    size_t tail = len - eo;                      /* 終端レコード＋コメント */
+    if ((uint64_t)cdo + cdsz > eo || cnt == 0xFFFF) return NULL;
+    typedef struct { const uint8_t *cd; const uint8_t *data; uint32_t csz; uint8_t *nd; size_t nl; uint32_t crc; } Ent;
+    Ent *z = xalloc(cnt * sizeof(Ent));
+    memset(z, 0, cnt * sizeof(Ent));
+    const uint8_t *p = src + cdo, *pe = src + cdo + cdsz;
+    int changed = 0, bad = 0;
+    for (uint32_t i = 0; i < cnt; i++) {
+        if (p + 46 > pe || rd32(p) != 0x02014b50u) { bad = 1; break; }
+        uint32_t fnl = rd16(p + 28), xl = rd16(p + 30), cl = rd16(p + 32);
+        if (p + 46 + fnl + xl + cl > pe) { bad = 1; break; }
+        uint32_t lho = rd32(p + 42), csz = rd32(p + 20), usz = rd32(p + 24);
+        if ((uint64_t)lho + 30 > cdo || rd32(src + lho) != 0x04034b50u) { bad = 1; break; }
+        const uint8_t *data = src + lho + 30 + rd16(src + lho + 26) + rd16(src + lho + 28);
+        if ((uint64_t)(data - src) + csz > cdo) { bad = 1; break; }
+        z[i].cd = p; z[i].data = data; z[i].csz = csz; z[i].nd = NULL; z[i].nl = 0; z[i].crc = 0;
+        char name[256];
+        if (fnl < sizeof(name)) {
+            for (uint32_t k = 0; k < fnl; k++) { char c = (char)p[46 + k]; name[k] = (c >= 'A' && c <= 'Z') ? c + 32 : c; }
+            name[fnl] = 0;
+            int want = 0;
+            for (int j = 0; j < g_ngff; j++) if (!strcmp(g_gff[j].res, name) && !lstrcmpW(g_gff[j].target, target)) { want = 1; break; }
+            uint16_t method = rd16(p + 10);
+            if (want && (method == 0 || method == 8)) {
+                uint8_t *raw = NULL;
+                if (method == 0) { if (csz == usz) { raw = xalloc(usz); memcpy(raw, data, usz); } }
+                else raw = inflate_raw(data, csz, usz);
+                if (!raw || crc32_of(raw, usz) != rd32(p + 16)) logw(L"ZIP 展開できない: %s %S", target, name);
+                else {
+                    z[i].nd = apply_gff(target, name, raw, usz, &z[i].nl);
+                    if (z[i].nd) { z[i].crc = crc32_of(z[i].nd, z[i].nl); changed++; }
+                }
+                xfree(raw);
+            }
+        }
+        p += 46 + fnl + xl + cl;
+    }
+    if (bad || !changed) {
+        if (bad) logw(L"ZIP の形が読めない: %s", target);
+        for (uint32_t i = 0; i < cnt; i++) xfree(z[i].nd);
+        xfree(z);
+        return NULL;
+    }
+    /* 書き直す：各項目は余分なフィールドなしのローカル見出し＋データ、中央ディレクトリは位置などを直して写す */
+    size_t total = tail;
+    for (uint32_t i = 0; i < cnt; i++) {
+        const uint8_t *c = z[i].cd;
+        size_t fnl = rd16(c + 28), xl = rd16(c + 30), cl = rd16(c + 32);
+        total += 30 + fnl + (z[i].nd ? z[i].nl : z[i].csz) + 46 + fnl + xl + cl;
+    }
+    uint8_t *o = xalloc(total), *q = o;
+    uint32_t *loff = xalloc(cnt * sizeof(uint32_t));
+    for (uint32_t i = 0; i < cnt; i++) {
+        const uint8_t *c = z[i].cd;
+        uint16_t fnl = rd16(c + 28);
+        loff[i] = (uint32_t)(q - o);
+        wr32(q, 0x04034b50u); wr16(q + 4, rd16(c + 6)); wr16(q + 6, (uint16_t)(rd16(c + 8) & ~8));
+        wr16(q + 8, z[i].nd ? 0 : rd16(c + 10)); wr16(q + 10, rd16(c + 12)); wr16(q + 12, rd16(c + 14));
+        wr32(q + 14, z[i].nd ? z[i].crc : rd32(c + 16));
+        wr32(q + 18, z[i].nd ? (uint32_t)z[i].nl : z[i].csz);
+        wr32(q + 22, z[i].nd ? (uint32_t)z[i].nl : rd32(c + 24));
+        wr16(q + 26, fnl); wr16(q + 28, 0);
+        memcpy(q + 30, c + 46, fnl); q += 30 + fnl;
+        if (z[i].nd) { memcpy(q, z[i].nd, z[i].nl); q += z[i].nl; }
+        else { memcpy(q, z[i].data, z[i].csz); q += z[i].csz; }
+    }
+    size_t ncdo = (size_t)(q - o);
+    for (uint32_t i = 0; i < cnt; i++) {
+        const uint8_t *c = z[i].cd;
+        size_t n = 46 + rd16(c + 28) + rd16(c + 30) + rd16(c + 32);
+        memcpy(q, c, n);
+        wr16(q + 8, (uint16_t)(rd16(c + 8) & ~8));
+        if (z[i].nd) { wr16(q + 10, 0); wr32(q + 16, z[i].crc); wr32(q + 20, (uint32_t)z[i].nl); wr32(q + 24, (uint32_t)z[i].nl); }
+        wr32(q + 42, loff[i]);
+        q += n;
+        xfree(z[i].nd);
+    }
+    memcpy(q, src + eo, tail);
+    wr32(q + 12, (uint32_t)(q - o - ncdo)); wr32(q + 16, (uint32_t)ncdo);
+    q += tail;
+    xfree(z); xfree(loff);
+    *olen = (size_t)(q - o);
+    return o;
+}
 /* ---- TLK V3.0: 行番号ごとに文字列を差し替える（原文の TLK はユーザーのものを使い、配布物には訳だけを入れる） ---- */
 static uint32_t le32(const uint8_t *p) { return (uint32_t)p[0] | p[1] << 8 | p[2] << 16 | (uint32_t)p[3] << 24; }
 static void put32(uint8_t *p, uint32_t v) { p[0] = (uint8_t)v; p[1] = (uint8_t)(v >> 8); p[2] = (uint8_t)(v >> 16); p[3] = (uint8_t)(v >> 24); }
@@ -588,6 +827,7 @@ static int build(const WCHAR *target, const WCHAR *src, const WCHAR *dst, int ki
     else if (kind == 3) { o = apply_erf(target, b, len, &olen); }
     else if (kind == 4) { o = apply_tlk(target, b, len, &olen); }
     else if (kind == 5) { o = apply_ncs(target, b, len, &olen); }
+    else if (kind == 6) { o = apply_zip(target, b, len, &olen); }
     int ok = 0;
     if (o) ok = write_all(dst, o, olen);
     logw(L"作成 %s: %s", ok ? L"成功" : L"失敗", dst);
@@ -694,7 +934,27 @@ static uint8_t *ttc_extract(const uint8_t *b, size_t len, const WCHAR *face, siz
     return NULL;
 }
 
-/* フォントのファイル名から、ゲームに読ませるファイルを決める（TTC なら取り出した TTF を作る） */
+/* TrueType の prep を「INSTCTRL で字ごとの命令を実行しない」だけにする（FreeType は字の輪郭をそのまま使う）。
+   BIZ UDP明朝を FreeType で描くと、12・15・21px などで「ロ」の上の横線がヒンティングで消えるため */
+static int sfnt_nohint(uint8_t *o, size_t len)
+{
+    if (len < 12) return 0;
+    unsigned n = be16(o + 4);
+    if (12 + 16 * (size_t)n > len) return 0;
+    for (unsigned i = 0; i < n; i++) {
+        uint8_t *r = o + 12 + 16 * i;
+        if (memcmp(r, "prep", 4)) continue;
+        size_t off = be32(r + 8), l = be32(r + 12);
+        if (l < 4 || off + l > len) return 0;
+        static const uint8_t prog[4] = {0xB1, 0x01, 0x01, 0x8E};   /* PUSHB[1] 1 1、INSTCTRL（選択子 1：字の命令を禁止） */
+        memcpy(o + off, prog, 4); memset(o + off + 4, 0, l - 4);
+        r[12] = 0; r[13] = 0; r[14] = 0; r[15] = 4;
+        return 1;
+    }
+    return 0;
+}
+
+/* フォントのファイル名から、ゲームに読ませるファイルを決める（TTC なら取り出した TTF を作る。ヒンティングを止めるときは TTF も写しを作る） */
 static int resolve_font(const WCHAR *name, WCHAR *out)
 {
     WCHAR src[MAX_PATH] = {0}, d[MAX_PATH];
@@ -710,13 +970,22 @@ static int resolve_font(const WCHAR *name, WCHAR *out)
         if (file_info(d, NULL)) lstrcpyW(src, d);
     }
     if (!*src) { logw(L"フォントが見つからない: %s", name); return 0; }
-    if (lstrcmpiW(src + lstrlenW(src) - 4, L".ttc")) { lstrcpyW(out, src); return 1; }
+    int ttc = !lstrcmpiW(src + lstrlenW(src) - 4, L".ttc");
+    if (!ttc && g_hinting) { lstrcpyW(out, src); return 1; }
+    /* 作るファイル：<名前>.ttf（ヒンティングあり）か <名前>_nohint.ttf（なし）。もう片方は消す */
+    WCHAR other[MAX_PATH];
     lstrcpyW(out, g_jp); lstrcatW(out, L"cache\\fonts\\"); lstrcatW(out, name);
-    lstrcpyW(out + lstrlenW(out) - 4, L".ttf");
+    lstrcpyW(out + lstrlenW(out) - 4, L"_nohint.ttf");
+    lstrcpyW(other, out);
+    lstrcpyW(other + lstrlenW(other) - 11, L".ttf");
+    if (g_hinting) { WCHAR t2[MAX_PATH]; lstrcpyW(t2, out); lstrcpyW(out, other); lstrcpyW(other, t2); }
+    if (file_info(other, NULL)) DeleteFileW(other);
     WIN32_FILE_ATTRIBUTE_DATA s, t;
     if (file_info(src, &s) && file_info(out, &t) && CompareFileTime(&t.ftLastWriteTime, &s.ftLastWriteTime) >= 0) return 1;
     size_t len, olen = 0; uint8_t *b = read_all(src, &len), *o = NULL;
-    if (b) o = ttc_extract(b, len, g_face, &olen);
+    if (b && ttc) o = ttc_extract(b, len, g_face, &olen);
+    else if (b) { o = b; olen = len; b = NULL; }
+    if (o && !g_hinting && !sfnt_nohint(o, olen)) logw(L"フォントに prep がなく、ヒンティングを止められない: %s", src);
     int ok = o && write_all(out, o, olen);
     logw(L"フォント作成 %s: %s（%s から「%s」）", ok ? L"成功" : L"失敗", out, src, g_face);
     xfree(b); xfree(o);
@@ -774,6 +1043,7 @@ static int compute(const WCHAR *rel, WCHAR *out)
     else if ((wends(rel, L".mod") || wends(rel, L".hak") || wends(rel, L".erf")) && has_rules(g_gff, g_ngff, t)) kind = 3;
     else if (wends(rel, L".tlk") && has_rules(g_tlk, g_ntlk, t)) kind = 4;
     else if (wends(rel, L".ncs") && has_rules(g_ncs, g_nncs, t)) kind = 5;
+    else if (wends(rel, L".zip") && has_rules(g_gff, g_ngff, t)) kind = 6;
     if (kind) {
         lstrcpyW(out, g_jp); lstrcatW(out, L"cache\\"); lstrcatW(out, key);
         if (build(t, src, out, kind)) return 1;
@@ -1144,6 +1414,7 @@ static void init(void)
     GetPrivateProfileStringW(L"nwn2jp", L"FontRegular", g_fontR, g_fontR, MAX_PATH, ini);
     GetPrivateProfileStringW(L"nwn2jp", L"FontBold", g_fontB, g_fontB, MAX_PATH, ini);
     GetPrivateProfileStringW(L"nwn2jp", L"FontFace", g_face, g_face, 128, ini);
+    g_hinting = GetPrivateProfileIntW(L"nwn2jp", L"Hinting", 0, ini);
     if (g_log) {
         WCHAR lp[MAX_PATH]; lstrcpyW(lp, g_jp); lstrcatW(lp, g_toolset ? L"nwn2jp_toolset.log" : L"nwn2jp.log");
         g_logh = r_CreateFileW(lp, GENERIC_WRITE, FILE_SHARE_READ, NULL, CREATE_ALWAYS, 0, NULL);

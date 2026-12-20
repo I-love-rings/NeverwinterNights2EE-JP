@@ -25,6 +25,9 @@ BypassJapaneseFolder=1
 FontRegular=BIZ-UDMinchoM.ttc
 FontBold=
 FontFace=BIZ UDPMincho Medium
+; 1 にすると、フォントのヒンティング（字ごとの線の位置合わせ）を使います。0 のままなら使いません
+; （BIZ UDP明朝では、使うと大きさによって「ロ」の上の線などが消えるため）。
+Hinting=0
 """
 
 FORBID_EXT = ('.ttf', '.ttc', '.otf', '.log', '.pdb', '.lib', '.exp')
@@ -76,7 +79,7 @@ def main():
         sys.exit('入れてはいけないもの:\n  ' + '\n  '.join(bad))
 
     os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
-    zp = os.path.join(ROOT, 'dist', 'NWN2EE_JP_v1.0.0.zip')
+    zp = os.path.join(ROOT, 'dist', 'NWN2EE_JP_v1.0.1.zip')
     with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for dp, dn, fn in os.walk(P):
             for f in sorted(fn):

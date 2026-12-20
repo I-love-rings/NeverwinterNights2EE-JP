@@ -1,7 +1,7 @@
 #include <winver.h>
 1 VERSIONINFO
-FILEVERSION 1,0,0,0
-PRODUCTVERSION 1,0,0,0
+FILEVERSION 1,0,1,0
+PRODUCTVERSION 1,0,1,0
 FILEOS VOS_NT_WINDOWS32
 FILETYPE VFT_DLL
 BEGIN
@@ -11,11 +11,11 @@ BEGIN
     BEGIN
       VALUE "CompanyName", "I-love-rings (https://github.com/I-love-rings)\0"
       VALUE "FileDescription", "Neverwinter Nights 2 EE Japanese patch (unofficial, version.dll proxy)\0"
-      VALUE "FileVersion", "1.0.0.0\0"
+      VALUE "FileVersion", "1.0.1.0\0"
       VALUE "InternalName", "version.dll\0"
       VALUE "OriginalFilename", "version.dll\0"
       VALUE "ProductName", "NWN2 EE Japanese patch\0"
-      VALUE "ProductVersion", "1.0.0.0\0"
+      VALUE "ProductVersion", "1.0.1.0\0"
       VALUE "LegalCopyright", "MIT License. Translation patch. No game data included.\0"
       VALUE "Comments", "https://github.com/I-love-rings/NeverwinterNights2EE-JP\0"
     END
