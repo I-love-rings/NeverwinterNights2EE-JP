@@ -76,6 +76,10 @@ LAYOUT = [
      "sizetofit=true align=center color='E6E4D0'", "sizetofit=true align=left color='E6E4D0'"),
     (r'ui\default\enhanced\ee_loading_module.xml',
      "sizetofit=true align=center color='E6E4D0'", "sizetofit=true align=left color='E6E4D0'"),
+    # ゲーム中のロード画面の見出し（幅 167 では「ゲームを読み込む」が入らない）。タイトル画面の ee_pregame_loadmenu.xml と同じく幅を文字に合わせる
+    (r'ui\default\enhanced\ee_loadmenu.xml',
+     'name="TITLE_TEXT" strref="6496" x="ALIGN_CENTER" y="ALIGN_CENTER" width="167" height="28"',
+     'name="TITLE_TEXT" strref="6496" x="ALIGN_CENTER" y="ALIGN_CENTER" width="DYNAMIC" height="DYNAMIC"'),
 ]
 
 
